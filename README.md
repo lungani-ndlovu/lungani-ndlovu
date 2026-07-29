@@ -20,7 +20,7 @@ B.Eng. from the University of Eswatini (UNESWA).
 `C` `C++` `MATLAB`  `Low & Medium Voltage Wiring` `Technical Doumentation(Overleaf & Mirosoft Office)` `Welding` `Techincal Analysis(Schematics & Drawings)` `Soldering` `Signal Interfacing(including Serial to Ethernet Conversion)`
 
 ## Projects
--(Coming soon!)
+- Smart Bike Sharing System for Big Game Parks
 
 ## Connect
 - 📧 lunganindlovu601@gmail.com
