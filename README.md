@@ -21,6 +21,7 @@ B.Eng. from the University of Eswatini (UNESWA).
 
 ## Projects
 - Smart Bike Sharing System for Big Game Parks
+- Natural Language Control/Query Layer for Hardware (coming soon)
 
 ## Connect
 - 📧 lunganindlovu601@gmail.com
